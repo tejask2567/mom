@@ -1,0 +1,11 @@
+streamlit
+transformers
+torch
+openai-whisper
+soundfile
+librosa
+pyannote.audio 
+google-generativeai
+speechrecognition
+langchain-groq
+groq

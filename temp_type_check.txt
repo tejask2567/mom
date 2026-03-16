@@ -1,0 +1,227 @@
+﻿.\env\Scripts\python.exe : C:\Users\tejas\OneD
+rive\Desktop\mom\env\Lib\site-packages\pyannot
+e\audio\core\io.py:95: UserWarning: 
+At line:1 char:1
++ .\env\Scripts\python.exe -c "
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( 
+   C:\Users\tejas\...: UserWarning: :String)  
+   [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandEr 
+   ror
+ 
+torchcodec is not available, using soundfile 
+fallback for audio decoding.
+Original error: Could not load libtorchcodec. 
+Likely causes:
+          1. FFmpeg is not properly installed 
+in your environment. We support
+             versions 4, 5, 6, 7, and 8, and 
+we attempt to load libtorchcodec
+             for each of those versions. 
+Errors for versions not installed on
+             your system are expected; only 
+the error for your installed FFmpeg
+             version is relevant. On Windows, 
+ensure you've installed the
+             "full-shared" version which 
+ships DLLs.
+          2. The PyTorch version (2.10.0+cpu) 
+is not compatible with
+             this version of TorchCodec. 
+Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchc
+odec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see 
+exceptions below.
+
+        The following exceptions were raised 
+as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8:
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1442, in load_library
+    ctypes.CDLL(path)
+  File "C:\Users\tejas\AppData\Local\Programs\
+Python\Python312\Lib\ctypes\__init__.py", 
+line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: Could not find module 'C:\U
+sers\tejas\OneDrive\Desktop\mom\env\Lib\site-p
+ackages\torchcodec\libtorchcodec_core8.dll' 
+(or one of its dependencies). Try using the 
+full path with constructor syntax.
+
+The above exception was the direct cause of 
+the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torchcodec\_core\ops.py", 
+line 57, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1444, in load_library
+    raise OSError(f"Could not load this 
+library: {path}") from e
+OSError: Could not load this library: C:\Users
+\tejas\OneDrive\Desktop\mom\env\Lib\site-packa
+ges\torchcodec\libtorchcodec_core8.dll
+
+FFmpeg version 7:
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1442, in load_library
+    ctypes.CDLL(path)
+  File "C:\Users\tejas\AppData\Local\Programs\
+Python\Python312\Lib\ctypes\__init__.py", 
+line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: Could not find module 'C:\U
+sers\tejas\OneDrive\Desktop\mom\env\Lib\site-p
+ackages\torchcodec\libtorchcodec_core7.dll' 
+(or one of its dependencies). Try using the 
+full path with constructor syntax.
+
+The above exception was the direct cause of 
+the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torchcodec\_core\ops.py", 
+line 57, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1444, in load_library
+    raise OSError(f"Could not load this 
+library: {path}") from e
+OSError: Could not load this library: C:\Users
+\tejas\OneDrive\Desktop\mom\env\Lib\site-packa
+ges\torchcodec\libtorchcodec_core7.dll
+
+FFmpeg version 6:
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1442, in load_library
+    ctypes.CDLL(path)
+  File "C:\Users\tejas\AppData\Local\Programs\
+Python\Python312\Lib\ctypes\__init__.py", 
+line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: Could not find module 'C:\U
+sers\tejas\OneDrive\Desktop\mom\env\Lib\site-p
+ackages\torchcodec\libtorchcodec_core6.dll' 
+(or one of its dependencies). Try using the 
+full path with constructor syntax.
+
+The above exception was the direct cause of 
+the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torchcodec\_core\ops.py", 
+line 57, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1444, in load_library
+    raise OSError(f"Could not load this 
+library: {path}") from e
+OSError: Could not load this library: C:\Users
+\tejas\OneDrive\Desktop\mom\env\Lib\site-packa
+ges\torchcodec\libtorchcodec_core6.dll
+
+FFmpeg version 5:
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1442, in load_library
+    ctypes.CDLL(path)
+  File "C:\Users\tejas\AppData\Local\Programs\
+Python\Python312\Lib\ctypes\__init__.py", 
+line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: Could not find module 'C:\U
+sers\tejas\OneDrive\Desktop\mom\env\Lib\site-p
+ackages\torchcodec\libtorchcodec_core5.dll' 
+(or one of its dependencies). Try using the 
+full path with constructor syntax.
+
+The above exception was the direct cause of 
+the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torchcodec\_core\ops.py", 
+line 57, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1444, in load_library
+    raise OSError(f"Could not load this 
+library: {path}") from e
+OSError: Could not load this library: C:\Users
+\tejas\OneDrive\Desktop\mom\env\Lib\site-packa
+ges\torchcodec\libtorchcodec_core5.dll
+
+FFmpeg version 4:
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1442, in load_library
+    ctypes.CDLL(path)
+  File "C:\Users\tejas\AppData\Local\Programs\
+Python\Python312\Lib\ctypes\__init__.py", 
+line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: Could not find module 'C:\U
+sers\tejas\OneDrive\Desktop\mom\env\Lib\site-p
+ackages\torchcodec\libtorchcodec_core4.dll' 
+(or one of its dependencies). Try using the 
+full path with constructor syntax.
+
+The above exception was the direct cause of 
+the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torchcodec\_core\ops.py", 
+line 57, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "C:\Users\tejas\OneDrive\Desktop\mom\en
+v\Lib\site-packages\torch\_ops.py", line 
+1444, in load_library
+    raise OSError(f"Could not load this 
+library: {path}") from e
+OSError: Could not load this library: C:\Users
+\tejas\OneDrive\Desktop\mom\env\Lib\site-packa
+ges\torchcodec\libtorchcodec_core4.dll
+[end of libtorchcodec loading traceback].
+  warnings.warn(
+C:\Users\tejas\OneDrive\Desktop\mom\env\Lib\si
+te-packages\pyannote\audio\models\blocks\pooli
+ng.py:103: UserWarning: std(): degrees of 
+freedom is <= 0. Correction should be 
+strictly less than the reduction factor 
+(input numel divided by output numel). 
+(Triggered internally at C:\actions-runner\_wo
+rk\pytorch\pytorch\pytorch\aten\src\ATen\nativ
+e\ReduceOps.cpp:1857.)
+  std = sequences.std(dim=-1, correction=1)
+<class 'pyannote.audio.pipelines.speaker_diarization.DiarizeOutput'>
+No itertracks
+['__annotations__', '__class__', '__dataclass_fields__', '__dataclass_params__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__match_args__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'exclusive_speaker_diarization', 'serialize', 'speaker_diarization', 'speaker_embeddings']
+DiarizeOutput properties:
